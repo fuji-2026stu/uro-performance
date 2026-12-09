@@ -42,7 +42,8 @@
   }
   .reserve-btn:hover { background: #fff; }
   .note { color: #bbb; font-size: .9rem; }
-  .flyer { margin: 0 0 20px; }
+  .flyers { display: flex; gap: 16px; align-items: flex-start; }
+  .flyer { flex: 1; margin: 0; min-width: 0; }
   .flyer img {
     width: 100%; height: auto; display: block;
     border-radius: 8px; border: 1px solid #444;
@@ -118,14 +119,16 @@
 
   <section class="reveal">
     <h2>公演チラシ</h2>
-    <figure class="flyer">
-      <img src="flyer-front.jpg" alt="公演チラシ（表面）">
-      <figcaption>表面</figcaption>
-    </figure>
-    <figure class="flyer">
-      <img src="flyer-back.jpg" alt="公演チラシ（裏面）">
-      <figcaption>裏面</figcaption>
-    </figure>
+    <div class="flyers">
+      <figure class="flyer">
+        <img src="flyer-front.jpg" alt="公演チラシ（表面）">
+        <figcaption>表面</figcaption>
+      </figure>
+      <figure class="flyer">
+        <img src="flyer-back.jpg" alt="公演チラシ（裏面）">
+        <figcaption>裏面</figcaption>
+      </figure>
+    </div>
   </section>
 
   <section class="reveal">
